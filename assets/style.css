@@ -1551,3 +1551,28 @@ body.hide-note .btc-note{display:none}
 .folder .ftxt{display:flex;flex-direction:column}
 .folder .ftxt small{opacity:.65}
 .genre details.folder>.cards{margin-top:10px}
+
+/* Be the Change! READING（区切り・訳・構文メモ）と設問 */
+.btc-para{margin:0 0 18px}
+.btc .snt{margin:0 0 10px}
+.btc .ens{line-height:2.2;font-size:1.02rem}
+.btc .ck{display:inline-block;vertical-align:top;padding:0 2px;border-radius:4px;cursor:pointer}
+.btc .ck+.ck::before{content:"/";opacity:.4;margin-right:4px}
+body.no-slash .btc .ck+.ck::before{content:"";margin:0}
+body.no-slash .btc .ck+.ck{margin-left:.3em}
+.btc .cja{display:none;font-size:.78rem;line-height:1.4;opacity:.75;max-width:16em;border-top:1px dashed rgba(127,127,127,.4)}
+body.show-cja .btc .cja,.btc .ck.open .cja{display:block}
+.btc .sja{display:none;font-size:.92rem;line-height:1.7;opacity:.8;border-left:3px solid rgba(127,127,127,.35);padding-left:10px;margin-top:2px}
+body.show-sja .btc .sja{display:block}
+.btc .syn{margin:4px 0 0;padding:6px 10px 6px 26px;font-size:.86rem;line-height:1.6;background:rgba(127,127,127,.1);border-radius:8px}
+body.hide-syn .btc .syn{display:none}
+.btc-warn{font-size:.85rem;padding:8px 12px;border-radius:8px;background:rgba(200,150,0,.15)}
+.btc-q{padding-left:1.4em}
+.btc-q li{margin:0 0 14px;line-height:1.6}
+.btc-q .ans,.btc-sum .blank{font:inherit;cursor:pointer}
+.btc-q .ans{margin-top:6px;padding:10px 14px;min-height:44px;border-radius:999px;border:1px solid rgba(127,127,127,.4);background:transparent;color:inherit}
+.btc-q .ansbox{display:none;margin-top:6px;padding:8px 12px;border-radius:8px;background:rgba(127,127,127,.12)}
+.btc-q li.shown .ansbox{display:block}
+.btc-sum{line-height:2.4}
+.btc-sum .blank{min-width:4.5em;min-height:36px;padding:2px 10px;margin:0 3px;border-radius:8px;border:1px dashed rgba(127,127,127,.6);background:rgba(127,127,127,.08);color:inherit}
+.btc-sum .blank.shown{border-style:solid;font-weight:700}
