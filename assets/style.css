@@ -1520,3 +1520,23 @@ body[data-red="on"] .yaku:not(.shown) .tag{color:#fff}
 .secnav a{font-size:12.5px; padding:7px 12px; border-radius:999px; border:1px solid var(--rule); color:var(--ink-2); text-decoration:none}
 .secnav a:hover{background:var(--hover); color:var(--accent)}
 .sec-empty{margin:0; padding:14px 16px; border:1px dashed var(--rule); border-radius:12px; color:var(--ink-3); font-size:13px}
+
+/* Be the Change! 本文ページ */
+.btc{max-width:760px;margin:0 auto;padding:16px 16px 80px}
+.btc-sub{color:var(--muted,#667);margin:0 0 12px}
+.btc-sec h2{font-size:1.1rem;margin:28px 0 10px;display:flex;gap:10px;align-items:baseline}
+.btc-sec .pg{font-size:.8rem;font-weight:600;padding:2px 8px;border-radius:999px;background:rgba(127,127,127,.18)}
+.btc-sec h3{font-size:1rem;margin:16px 0 6px}
+.btc-p{margin:0 0 14px}
+.btc-p .en{margin:0;line-height:1.85;font-size:1.02rem}
+.btc-p .ja{margin:4px 0 0;line-height:1.7;font-size:.92rem;opacity:.78;border-left:3px solid rgba(127,127,127,.35);padding-left:10px}
+.btc-note{font-size:.88rem;line-height:1.7;padding:8px 12px;border-radius:8px;background:rgba(127,127,127,.12);margin:8px 0}
+body.hide-ja .btc-p .ja{display:none}
+body.hide-note .btc-note{display:none}
+.btc-vocab{width:100%;border-collapse:collapse;font-size:.95rem}
+.btc-vocab td{padding:7px 6px;border-bottom:1px solid rgba(127,127,127,.2);vertical-align:top}
+.btc-vocab .w{font-weight:600;white-space:nowrap}
+.btc-vocab .p{opacity:.6;white-space:nowrap;text-align:right}
+.btc-cardlink{display:inline-block;padding:12px 4px;font-weight:600}
+.btc-nav{display:flex;justify-content:space-between;margin-top:28px}
+.btc-nav a{padding:12px 4px;font-weight:600}

@@ -253,3 +253,6 @@ button.glass { font: inherit; color: inherit; }
 
 /* 範囲の一覧: 本の章の名前 */
 .part .ch { font-size: 12px; color: var(--sage); margin-top: 2px; line-height: 1.4; }
+
+/* 教科書の本文ページへのリンク */
+.answer .seelink { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--sage); text-decoration: underline; text-underline-offset: 3px; padding: 8px 0; }
