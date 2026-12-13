@@ -1576,3 +1576,5 @@ body.hide-syn .btc .syn{display:none}
 .btc-sum{line-height:2.4}
 .btc-sum .blank{min-width:4.5em;min-height:36px;padding:2px 10px;margin:0 3px;border-radius:8px;border:1px dashed rgba(127,127,127,.6);background:rgba(127,127,127,.08);color:inherit}
 .btc-sum .blank.shown{border-style:solid;font-weight:700}
+
+.card .stats .pgno{font-weight:700}
