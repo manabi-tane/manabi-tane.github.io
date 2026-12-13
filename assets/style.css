@@ -1540,3 +1540,14 @@ body.hide-note .btc-note{display:none}
 .btc-cardlink{display:inline-block;padding:12px 4px;font-weight:600}
 .btc-nav{display:flex;justify-content:space-between;margin-top:28px}
 .btc-nav a{padding:12px 4px;font-weight:600}
+
+/* 本ごとのフォルダ */
+.genre details.folder{margin:10px 0}
+.genre details.folder>summary{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 14px;border:1px solid rgba(127,127,127,.3);border-radius:14px;cursor:pointer;list-style:none}
+.genre details.folder>summary::-webkit-details-marker{display:none}
+.genre details.folder>summary::after{content:"▸";margin-left:auto;transition:transform .15s}
+.genre details.folder[open]>summary::after{transform:rotate(90deg)}
+.folder .fico{font-size:1.5rem}
+.folder .ftxt{display:flex;flex-direction:column}
+.folder .ftxt small{opacity:.65}
+.genre details.folder>.cards{margin-top:10px}
