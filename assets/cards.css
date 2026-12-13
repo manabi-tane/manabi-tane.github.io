@@ -75,7 +75,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- 画面の枠 ---------- */
 .backnav { max-width: 880px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 18px 0; font-size: 13px; }
-.backnav a { color: var(--label2); text-decoration: none; }
+.backnav a { color: var(--label2); text-decoration: none; display: inline-block; padding: 12px 10px; margin: -12px -10px; }  /* 押せる範囲を広げる(見た目は変えない) */
 .backnav a:hover { color: var(--sage); text-decoration: underline; text-underline-offset: 3px; }
 body:has(.session) .backnav { display: none; }   /* めくっている間は全画面なので隠す */
 .page { max-width: 880px; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 16px 48px; }
@@ -225,7 +225,7 @@ body:has(.session) .backnav { display: none; }   /* めくっている間は全�
 .counts span { font-size: 11px; color: var(--label2); }
 .empty { text-align: center; padding: 48px 20px; color: var(--label2); }
 .foot { margin-top: 28px; color: var(--label3); font-size: 12px; text-align: center; }
-.foot button { border: 0; background: none; color: var(--label2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 12px; }
+.foot button { border: 0; background: none; color: var(--label2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 12px; padding: 11px 6px; margin: -11px -2px; }
 @media (max-width: 560px) {
   .row .pill { display: none; }   /* 説明の行（新しい ○枚）と同じ数なので、狭い画面では隠して名前に場所を回す */
   .row .title { -webkit-line-clamp: 3; }
@@ -250,3 +250,6 @@ button.glass { font: inherit; color: inherit; }
 .answer .use div:not(.k) { font-size: 14.5px; line-height: 1.5; }
 .answer .use b { font-weight: 700; margin-right: .6em; }
 .answer .use span { color: var(--label2); }
+
+/* 範囲の一覧: 本の章の名前 */
+.part .ch { font-size: 12px; color: var(--sage); margin-top: 2px; line-height: 1.4; }

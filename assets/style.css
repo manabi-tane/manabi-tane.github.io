@@ -317,7 +317,7 @@ body.home{display:block; overflow:auto; height:auto; min-height:100dvh}
   font-size:11px; letter-spacing:.34em; color:var(--accent);
   font-weight:500; margin:0 0 16px;
 }
-.hero .eyebrow a{color:var(--ink-2); text-decoration:none; letter-spacing:.08em; font-size:12.5px}
+.hero .eyebrow a{color:var(--ink-2); text-decoration:none; letter-spacing:.08em; font-size:12.5px; display:inline-block; padding:12px 10px; margin:-12px -10px}
 .hero .eyebrow a:hover{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
 .hero h1{
   font-family:var(--mincho); font-weight:600; font-size:clamp(30px,5vw,44px);
@@ -403,7 +403,8 @@ a.nextwork:hover .nw-title{color:var(--accent)}
 :root[data-theme="dark"]{ --star:#E7C063; --star-soft:rgba(231,192,99,.16); }
 .star{
   font:inherit; font-size:17px; line-height:1; cursor:pointer;
-  background:transparent; border:0; padding:5px 7px; border-radius:9px;
+  background:transparent; border:0; padding:0 7px; border-radius:9px; min-width:36px; min-height:36px;
+  display:inline-flex; align-items:center; justify-content:center;   /* 指で押しやすい大きさ */
   color:var(--ink-3); flex:none;          /* 未登録でも見える濃さにする（WCAG 1.4.11） */
   transition:transform .14s ease, background .14s ease;
 }
@@ -413,7 +414,7 @@ a.nextwork:hover .nw-title{color:var(--accent)}
 .star[aria-pressed="true"]:hover{background:var(--star-soft)}
 a.card{position:relative}
 .card .meat{padding-inline-end:24px}
-.card .star{position:absolute; top:10px; inset-inline-end:8px}
+.card .star{position:absolute; top:6px; inset-inline-end:4px}
 header .star{font-size:18px}
 
 /* ══ お気に入りの棚（作品一覧の先頭） ════════════ */
@@ -750,7 +751,9 @@ body[data-pan="on"] #scroll{cursor:grab}
   border-block-end:1px solid var(--rule); background:var(--paper-4);
 }
 .pd-head b{font-size:13px; letter-spacing:.1em; font-weight:600}
-.pd-head .close{margin-inline-start:auto}
+.pd-head .close{margin-inline-start:auto; font:inherit; font-size:12px; padding:6px 12px; border-radius:999px; cursor:pointer;
+  background:transparent; border:1px solid var(--rule); color:var(--ink-2)}
+.pd-head .close:hover{background:var(--hover)}
 .pd-body{padding:14px}
 .pd-row{display:flex; align-items:center; gap:10px; margin-block-end:10px}
 .pd-lab{font-size:11px; color:var(--ink-3); letter-spacing:.1em; min-width:5.5em}
@@ -906,9 +909,9 @@ a.subcard:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
   border-block-start:1px solid var(--rule); margin-block-start:48px;
   padding-block:22px 8px; font-size:11.5px; line-height:1.95; color:var(--ink-3);
 }
-.sitefoot nav{display:flex; gap:18px; flex-wrap:wrap; margin-block-end:12px}
-.sitefoot a{color:var(--ink-2); text-decoration:none; border-block-end:1px solid var(--rule)}
-.sitefoot a:hover{color:var(--accent); border-block-end-color:var(--accent-line)}
+.sitefoot nav{display:flex; gap:2px 18px; flex-wrap:wrap; margin-block-end:12px}
+.sitefoot a{color:var(--ink-2); display:inline-block; padding-block:9px; text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:5px}
+.sitefoot a:hover{color:var(--accent); text-decoration-color:var(--accent-line)}
 .sitefoot a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
 .sitefoot p{margin:0}
 

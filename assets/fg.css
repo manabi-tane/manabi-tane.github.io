@@ -38,7 +38,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--gothic)
 a{color:var(--accent)}
 button{font:inherit;color:inherit}
 .backnav{max-width:760px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) 18px 0;font-size:13px}
-.backnav a{color:var(--ink-3);text-decoration:none}
+.backnav a{color:var(--ink-3);text-decoration:none;display:inline-block;padding:12px 10px;margin:-12px -10px}
 body:has(.fg-crumb) .backnav{display:none}   /* 章・問題の画面では、上の「← Focus Gold」だけにする */
 #app{max-width:760px;margin:0 auto;padding:0 16px}
 .fg-empty{padding:40px 0;color:var(--ink-2)}
@@ -178,3 +178,5 @@ a.fg-fig small{color:var(--accent);font-weight:700}
   background:var(--ink);color:var(--paper);border-radius:999px;padding:8px 18px;font-size:14px;transition:.25s;z-index:9}
 .fg-toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.fg-hid.on{animation:none}.fg-toast{transition:none}}
+
+.fg-note a{display:inline-block; padding:10px 6px; margin:-10px -6px}   /* 押せる範囲を広げる */
