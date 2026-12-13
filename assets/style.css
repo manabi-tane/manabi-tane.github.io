@@ -1514,3 +1514,9 @@ body[data-red="on"] .yaku:not(.shown) .tag{color:#fff}
   .rd-head .hlrow .chip,.rd-head .hlrow .lab{flex:none; white-space:nowrap}
 }
 @media (min-width:821px){ .rd-head .brand{flex:1 1 0; min-width:120px} }
+
+/* 英語の一覧: 区分けへのジャンプと、まだ中身のない区分け */
+.secnav{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 22px}
+.secnav a{font-size:12.5px; padding:7px 12px; border-radius:999px; border:1px solid var(--rule); color:var(--ink-2); text-decoration:none}
+.secnav a:hover{background:var(--hover); color:var(--accent)}
+.sec-empty{margin:0; padding:14px 16px; border:1px dashed var(--rule); border-radius:12px; color:var(--ink-3); font-size:13px}
