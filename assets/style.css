@@ -1578,3 +1578,11 @@ body.hide-syn .btc .syn{display:none}
 .btc-sum .blank.shown{border-style:solid;font-weight:700}
 
 .card .stats .pgno{font-weight:700}
+
+/* 古文・漢文の切り替えと検索 */
+.kq{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--rule);background:var(--paper,transparent);color:inherit}
+.ktabs{display:flex;gap:8px;margin:12px 0 0}
+.ktabs button{font:inherit;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:inherit;cursor:pointer}
+.ktabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.kcount{margin:10px 0 0;color:var(--ink-2);font-size:.9rem}
+.kind[hidden],.kind section[hidden],.kind a.card[hidden]{display:none}
