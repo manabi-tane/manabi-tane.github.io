@@ -1,0 +1,97 @@
+/* 年末仕様（見た目だけ）。色・飾り・影だけを変えて、ボタンの位置や大きさ、画面の作りは変えない。
+   消すときは、このファイルを外す（各ページの <link> と build.py の head() の1行）。 */
+:root{
+  --paper:#F2F5FA; --paper-2:#E6ECF5; --paper-3:#FBFCFF; --paper-4:#D9E2EF;
+  --ink:#1B2433; --ink-2:#47546A; --ink-3:#556379;
+  --rule:#C7D3E3; --rule-2:#DAE3EF;
+  --accent:#A8233A; --accent-soft:rgba(168,35,58,.12); --accent-line:rgba(168,35,58,.42);
+  --hover:rgba(27,36,51,.07);
+  --shadow:0 1px 2px rgba(20,35,60,.07), 0 8px 24px rgba(20,35,60,.08);
+  --on-accent:#fff;
+  /* 単語カード */
+  --sage:#A8233A; --sage-deep:#8A1C30; --page:#F2F5FA; --glass:#FBFCFF; --glass-hover:#fff;
+  --label:#1B2433; --label2:#47546A; --label3:#556379; --hair:#DAE3EF; --edge:#C7D3E3;
+  --fill:rgba(27,36,51,.055); --new-bg:rgba(168,35,58,.11); --green:#2F6B4F;
+  /* 単語メモ */
+  --bg:#F2F5FA; --fg:#1B2433; --card:#fff; --line:#C7D3E3; --ac:#A8233A; --ac-fg:#fff;
+  /* 英検 */
+  --card-bg:#fff; --text:#1B2433; --border:#C7D3E3; --accent2:#2F6B4F;
+  --star:#7A5200; --star-soft:rgba(122,82,0,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1522; --paper-2:#151F30; --paper-3:#1B2740; --paper-4:#24334F;
+    --ink:#EDF2FA; --ink-2:#B4C0D4; --ink-3:#93A2BB;
+    --rule:#2C3B57; --rule-2:#222F47;
+    --accent:#F2C66D; --accent-soft:rgba(242,198,109,.16); --accent-line:rgba(242,198,109,.5);
+    --hover:rgba(237,242,250,.09);
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.4);
+    --on-accent:#0E1522;
+    --sage:#F2C66D; --sage-deep:#F7D68F; --page:#0E1522; --glass:#1B2740; --glass-hover:#24334F;
+    --label:#EDF2FA; --label2:#B4C0D4; --label3:#93A2BB; --hair:#222F47; --edge:#2C3B57;
+    --fill:rgba(237,242,250,.07); --new-bg:rgba(242,198,109,.14); --green:#8FCBA6;
+    --bg:#0E1522; --fg:#EDF2FA; --card:#1B2740; --line:#2C3B57; --ac:#F2C66D; --ac-fg:#0E1522;
+    --card-bg:#1B2740; --text:#EDF2FA; --border:#2C3B57; --accent2:#8FCBA6;
+    --star:#F2C66D; --star-soft:rgba(242,198,109,.16);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E1522; --paper-2:#151F30; --paper-3:#1B2740; --paper-4:#24334F;
+  --ink:#EDF2FA; --ink-2:#B4C0D4; --ink-3:#93A2BB;
+  --rule:#2C3B57; --rule-2:#222F47;
+  --accent:#F2C66D; --accent-soft:rgba(242,198,109,.16); --accent-line:rgba(242,198,109,.5);
+  --hover:rgba(237,242,250,.09);
+  --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.4);
+  --on-accent:#0E1522;
+  --sage:#F2C66D; --sage-deep:#F7D68F; --page:#0E1522; --glass:#1B2740; --glass-hover:#24334F;
+  --label:#EDF2FA; --label2:#B4C0D4; --label3:#93A2BB; --hair:#222F47; --edge:#2C3B57;
+  --fill:rgba(237,242,250,.07); --new-bg:rgba(242,198,109,.14); --green:#8FCBA6;
+  --bg:#0E1522; --fg:#EDF2FA; --card:#1B2740; --line:#2C3B57; --ac:#F2C66D; --ac-fg:#0E1522;
+  --card-bg:#1B2740; --text:#EDF2FA; --border:#2C3B57; --accent2:#8FCBA6;
+  --star:#F2C66D; --star-soft:rgba(242,198,109,.16);
+}
+
+/* 画面のいちばん上の細い飾り（赤・金・松の緑）。位置は固定で、画面の作りには影響しない */
+body::before{
+  content:""; position:fixed; inset:0 0 auto 0; height:3px; z-index:9999; pointer-events:none;
+  background:repeating-linear-gradient(90deg,#A8233A 0 24px,#E3B341 24px 34px,#2F6B4F 34px 58px,#E3B341 58px 68px);
+}
+/* ゆっくり降る雪。触れない・文字の邪魔をしない */
+html::before{
+  content:""; position:fixed; inset:0; z-index:9998; pointer-events:none; opacity:.55;
+  background-image:
+    radial-gradient(circle at 20px 30px, rgba(120,150,190,.55) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 120px 90px, rgba(120,150,190,.45) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 220px 40px, rgba(120,150,190,.5) 0 2.5px, transparent 3px),
+    radial-gradient(circle at 70px 170px, rgba(120,150,190,.4) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 180px 210px, rgba(120,150,190,.5) 0 2px, transparent 2.5px);
+  background-size:260px 260px,300px 300px,340px 340px,280px 280px,320px 320px;
+  animation:wn-snow 28s linear infinite;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) html::before,:root:not([data-theme="light"])::before{ filter:brightness(2.2) }
+}
+:root[data-theme="dark"]::before{ filter:brightness(2.2) }
+@keyframes wn-snow{
+  to{ background-position:30px 260px,-40px 300px,60px 340px,-20px 280px,40px 320px }
+}
+@media (prefers-reduced-motion:reduce){ html::before{ animation:none; opacity:.3 } }
+@media print{ html::before,body::before{ display:none !important } }
+
+/* 小さな飾り */
+.tb-brand::after{ content:" ❄"; font-size:.7em; color:var(--accent); letter-spacing:0 }
+.subcard:hover,.card:hover{ border-color:var(--accent-line) }
+
+/* 一年の振り返り（ホーム） */
+.review{ position:relative; padding:18px 18px 16px; border:1px solid var(--accent-line); border-radius:16px;
+  background:linear-gradient(180deg,var(--accent-soft),transparent 70%), var(--paper-3) }
+.review h2{ margin-top:0 }
+.review .rv-lead{ margin:0 0 14px; color:var(--ink-2); font-size:13.5px; line-height:1.8 }
+.rv-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin:0 0 14px }
+.rv-stat{ padding:12px 12px 10px; border:1px solid var(--rule); border-radius:12px; background:var(--paper) }
+.rv-stat b{ display:block; font-family:var(--mincho); font-size:26px; line-height:1.2; color:var(--accent) }
+.rv-stat span{ font-size:12px; color:var(--ink-2) }
+.rv-sub{ margin:14px 0 6px; font-size:13px; font-weight:700; color:var(--ink-2) }
+.rv-new{ margin:0; padding-left:1.2em; font-size:13.5px; line-height:1.9; color:var(--ink) }
+.rv-msg{ margin:14px 0 0; font-size:13.5px; color:var(--ink) }
+.rv-none{ color:var(--ink-3); font-size:13px }
