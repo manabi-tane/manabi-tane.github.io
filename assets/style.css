@@ -1577,7 +1577,7 @@ body.hide-syn .btc .syn{display:none}
 .btc-sum .blank{min-width:4.5em;min-height:36px;padding:2px 10px;margin:0 3px;border-radius:8px;border:1px dashed rgba(127,127,127,.6);background:rgba(127,127,127,.08);color:inherit}
 .btc-sum .blank.shown{border-style:solid;font-weight:700}
 
-.card .stats .pgno{font-weight:700}
+.card .stats .pgno{position:static; inset:auto; display:inline; place-items:normal; font-size:inherit; color:inherit; font-weight:700}
 
 /* 古文・漢文の切り替えと検索 */
 .kq{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--rule);background:var(--paper,transparent);color:inherit}
